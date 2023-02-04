@@ -1,0 +1,4 @@
+*.png
+!/images/*.png
+!/earthmap.png
+*.asv
